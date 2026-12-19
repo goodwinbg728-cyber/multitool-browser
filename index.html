@@ -30,6 +30,7 @@
     </a>
     <nav class="nav" aria-label="Разделы страницы">
       <a href="#new">Что нового</a>
+      <a href="#av">Антивирус</a>
       <a href="#features">Возможности</a>
       <a href="#shots">Скриншоты</a>
       <a href="#install">Установка</a>
@@ -124,6 +125,41 @@
         <h3>Ссылка в Markdown</h3>
         <p>Копирует страницу сразу как <code>[название](ссылка)</code> — удобно для заметок и чатов.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="section av" id="av">
+  <div class="wrap">
+    <div class="section-head av-head reveal">
+      <p class="kicker">Второе приложение</p>
+      <h2>MultiTool Антивирус — теперь отдельное приложение</h2>
+      <p class="av-lead">Тот же аккуратный стиль, что и у браузера, но для защиты компьютера: эвристики файлов и архивов, карантин, контроль автозагрузки и наблюдение за папками в реальном времени.</p>
+    </div>
+    <div class="av-grid">
+      <div class="av-shot reveal">
+        <img src="assets/av-home.jpg" alt="Главное окно MultiTool Антивируса: щит защиты и статистика" width="1240" height="820">
+      </div>
+      <div class="av-info reveal">
+        <ul class="av-list">
+          <li><b>Умное сканирование</b><span>Быстрая проверка папок и полная — с эвристиками: скрытые exe, двойные расширения, опасные скрипты, PDF с /Launch, zip-slip и архивы-бомбы, цифровые подписи.</span></li>
+          <li><b>Защита в реальном времени</b><span>Наблюдает за Загрузками, Рабочим столом, Документами и Temp: новый опасный файл сразу отправляется в карантин.</span></li>
+          <li><b>Карантин и журнал</b><span>Файлы изолируются с возможностью восстановления; история проверок и экспорт в CSV.</span></li>
+          <li><b>Автозагрузка</b><span>Показывает всё, что запускается с Windows, проверяет каждый файл и позволяет убрать лишнее.</span></li>
+          <li><b>Защитник Windows и VirusTotal</b><span>Статус встроенной защиты, запуск проверки и обновление баз в один клик; сверка SHA-256 с VirusTotal по желанию.</span></li>
+          <li><b>Тёмная и светлая темы, трей</b><span>Сворачивается в трей и продолжает следить за папками, присылая уведомления.</span></li>
+        </ul>
+        <div class="av-download">
+          <a class="btn btn-big" href="https://github.com/goodwinbg728-cyber/multitool-antivirus/releases/download/v1.0/MultiToolAntivirus-Windows.zip" download>
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Скачать антивирус для Windows
+          </a>
+          <div class="av-file">
+            <span>ZIP · 35,1 МБ · Windows 10/11 (64 бит)</span>
+            <div class="av-hash-row"><code id="hashAv">66ba87061d0f16276a0ee562d5842aed5d569740b8eeeca558fcf0483f4cc5ef</code><button class="btn btn-small btn-ghost" type="button" id="copyHashAv">Скопировать хэш</button></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -234,6 +270,30 @@
         </button>
         <figcaption>Заметки Ctrl+Shift+N</figcaption>
       </figure>
+      <figure class="shot reveal">
+        <button class="shot-btn" type="button" data-full="assets/av-scan.jpg" data-caption="MultiTool Антивирус: результаты проверки">
+          <img src="assets/av-scan.jpg" alt="Результаты проверки в MultiTool Антивирусе" width="1240" height="820">
+        </button>
+        <figcaption>Антивирус: результаты проверки</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <button class="shot-btn" type="button" data-full="assets/av-startup.jpg" data-caption="MultiTool Антивирус: автозагрузка">
+          <img src="assets/av-startup.jpg" alt="Список автозагрузки в MultiTool Антивирусе" width="1240" height="820">
+        </button>
+        <figcaption>Антивирус: автозагрузка</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <button class="shot-btn" type="button" data-full="assets/av-quarantine.jpg" data-caption="MultiTool Антивирус: карантин">
+          <img src="assets/av-quarantine.jpg" alt="Карантин в MultiTool Антивирусе" width="1240" height="820">
+        </button>
+        <figcaption>Антивирус: карантин</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <button class="shot-btn" type="button" data-full="assets/av-settings.jpg" data-caption="MultiTool Антивирус: светлая тема и настройки">
+          <img src="assets/av-settings.jpg" alt="Настройки MultiTool Антивируса в светлой теме" width="1240" height="820">
+        </button>
+        <figcaption>Антивирус: настройки (светлая тема)</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -327,6 +387,7 @@
       <span>MultiTool Браузер · бесплатно · Windows 10/11 (64 бит)</span>
     </div>
     <div class="foot-links">
+      <a href="#av">Антивирус</a>
       <a href="https://github.com/goodwinbg728-cyber/multitool-browser" target="_blank" rel="noopener">GitHub</a>
       <a href="https://github.com/goodwinbg728-cyber/multitool-browser/releases" target="_blank" rel="noopener">Releases</a>
       <a class="btn btn-small" href="https://github.com/goodwinbg728-cyber/multitool-browser/releases/download/v1.0/MultiToolBrowser-Windows.zip" download>Скачать</a>
