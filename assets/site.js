@@ -44,15 +44,16 @@
     });
   });
 
-  var copyHash = document.getElementById('copyHash');
-  var hashText = document.getElementById('hashText');
-  if (copyHash && hashText) {
-    copyHash.addEventListener('click', function () {
-      var text = hashText.textContent.trim();
+  function bindCopy(btnId, elId) {
+    var copyBtn = document.getElementById(btnId);
+    var source = document.getElementById(elId);
+    if (!copyBtn || !source) return;
+    copyBtn.addEventListener('click', function () {
+      var text = source.textContent.trim();
       var done = function () {
-        var old = copyHash.textContent;
-        copyHash.textContent = 'Скопировано';
-        setTimeout(function () { copyHash.textContent = old; }, 1800);
+        var old = copyBtn.textContent;
+        copyBtn.textContent = 'Скопировано';
+        setTimeout(function () { copyBtn.textContent = old; }, 1800);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done, function () {});
@@ -66,6 +67,8 @@
       }
     });
   }
+  bindCopy('copyHash', 'hashText');
+  bindCopy('copyHashAv', 'hashAv');
 
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
