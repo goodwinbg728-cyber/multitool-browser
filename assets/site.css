@@ -321,6 +321,27 @@ h2 { margin: 0; font-size: clamp(27px, 3.4vw, 40px); letter-spacing: -0.8px; fon
   .lb-prev { left: 6px; }
   .lb-next { right: 6px; }
 }
+/* ---------- антивирус ---------- */
+.av-head { max-width: 860px; }
+.av-lead { color: var(--muted); font-size: 17px; margin: 12px 0 0; }
+.av-grid { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 34px; align-items: center; }
+.av-shot img { border-radius: var(--radius); border: 1px solid var(--line-strong); box-shadow: var(--shadow); }
+.av-list { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 9px; }
+.av-list li { background: var(--surface); border: 1px solid var(--line); border-radius: 13px; padding: 11px 15px; }
+.av-list b { display: block; font-size: 15px; margin-bottom: 2px; }
+.av-list span { color: var(--muted); font-size: 14px; }
+.av-download { margin-top: 4px; }
+.av-file { margin-top: 12px; color: var(--muted); font-size: 13.5px; display: flex; flex-direction: column; gap: 8px; }
+.av-hash-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.av-hash-row code { word-break: break-all; font-size: 11.5px; }
+.shot.reveal:nth-child(9) { transition-delay: 0.05s; }
+.shot.reveal:nth-child(10) { transition-delay: 0.1s; }
+.shot.reveal:nth-child(11) { transition-delay: 0.03s; }
+.shot.reveal:nth-child(12) { transition-delay: 0.08s; }
+@media (max-width: 920px) {
+  .av-grid { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .aurora, .window, .float-chip, .badge-dot { animation: none; }
