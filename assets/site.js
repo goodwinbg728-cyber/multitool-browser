@@ -3,6 +3,9 @@
   for (var i = 0; i < links.length; i++) {
     links[i].addEventListener('click', function () {
       this.setAttribute('data-clicked', 'true');
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: 'download-click', title: 'Клик «Скачать»', event: true });
+      }
     });
   }
 
