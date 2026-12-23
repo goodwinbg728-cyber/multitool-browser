@@ -69,6 +69,7 @@
   }
   bindCopy('copyHash', 'hashText');
   bindCopy('copyHashAv', 'hashAv');
+  bindCopy('copyHashGames', 'hashGames');
 
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
